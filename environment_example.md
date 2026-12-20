@@ -1,0 +1,3 @@
+DISCORD_TOKEN=your_discord_bot_token_here
+GUILD_ID=your_discord_server_id_here
+DOCKER_IMAGE=ubuntu:24.04
